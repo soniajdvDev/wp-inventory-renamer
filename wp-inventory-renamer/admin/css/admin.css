@@ -1,0 +1,10 @@
+/* Basic admin styles for the renamer plugin */
+#wp-inventory-renamer-results {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+#wp-inventory-renamer-status {
+    font-weight: bold;
+}
